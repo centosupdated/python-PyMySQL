@@ -1,8 +1,8 @@
 %global pypi_name PyMySQL
 
 Name:           python-%{pypi_name}
-Version:        0.9.3
-Release:        3%{?dist}
+Version:        0.10.1
+Release:        1%{?dist}
 Summary:        Pure-Python MySQL client library
 
 License:        MIT
@@ -62,6 +62,9 @@ rm -rf tests
 %{python3_sitelib}/pymysql/
 
 %changelog
+* Tue Oct 06 2020 Michal Schorm <mschorm@redhat.com> - 0.10.1-1
+- Rebase to 0.10 version to add support for MariaDB ed25519 authentication mechanism
+
 * Fri Dec 13 2019 Tomas Orsava <torsava@redhat.com> - 0.9.3-3
 - Exclude unsupported i686 arch
 
